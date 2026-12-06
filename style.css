@@ -1,0 +1,166 @@
+body{
+    background-color: rgb(188, 173, 178);
+}
+h1{
+    font-weight: bold;
+    color:#493324;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.p1{
+    text-align: center;
+    color: rgb(17, 58, 27);
+
+}
+.p2{
+    text-align: center;
+    color: #493324;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+    background-color: #f8f3eb;
+}
+.logo{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 27px;
+    font-weight: bold;
+    color:#493324;
+}
+.logo span{
+    color: #68745b;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #30251e;
+    font-size: 15px;
+    transition: 0.3s;
+    
+
+}
+.nav-links a:hover{
+    color:#a87950;
+   
+}
+.nav-links {
+    list-style: none;
+display: flex;
+gap: 32px;
+margin: 0px;
+padding: 0px;
+}
+/* HERO SECTION */
+
+.hero {
+min-height: 600px;
+
+display: flex;
+align-items: center;
+
+padding: 70px 8%;
+
+background-image:
+    linear-gradient(
+        rgba(30, 20, 15, 0.55),
+        rgba(30, 20, 15, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1800&q=85");
+
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+max-width: 600px;
+}
+
+/* SUBTITLE */
+
+.hero .subtitle {
+color: #8c8680;
+font-size: 13px;
+letter-spacing: 3px;
+text-align: left;
+}
+
+/* HEADING */
+
+.hero h1 {
+color: white;
+font-size: 60px;
+text-align: left;
+line-height: 1.2;
+margin: 20px 0;
+}
+
+/* DESCRIPTION */
+
+.hero .description {
+color: white;
+font-size: 16px;
+text-align: left;
+line-height: 1.8;
+margin-bottom: 25px;
+}
+
+.section {
+    padding: ___ 8%;
+    background-color: ___;
+}
+
+.section h2,h3 {
+    font-family: Georgia, serif;
+    color: #493324;
+    font-size: ___;
+}
+
+
+
+
+.section p {
+    max-width: 600px;
+    line-height: 1.7;
+    color: #493324;
+}
+
+.menu-list li {
+    display: flex;
+    justify-content: ___;
+    padding: 10px 0;
+    border-bottom: 1px dotted #493324;
+}
+.selection-library{
+    color: #493324;
+
+}
+.shelves{
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    padding:0;
+    
+}
+.shelves li{
+    flex: 1;
+    background-color:#493324;
+    color: #d8cdcd;
+    padding: 24px;
+    border-radius: 6px;
+
+    
+}
+.contact {
+    background-color:brown;
+}
+footer {
+    background-color:#493324;
+    color:white;
+    text-align: center;
+    padding: 30px;
+}
